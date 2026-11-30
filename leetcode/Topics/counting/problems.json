@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-26T19:05:02.262Z",
+  "updatedAt": "2026-11-30T04:20:22.399Z",
   "problems": [
     {
       "frontendId": "169",
@@ -484,6 +484,26 @@
           "path": "leetcode/2006-count-number-of-pairs-with-absolute-difference-k/2006-count-number-of-pairs-with-absolute-difference-k.py",
           "sha": "c7422ab885d238fc8bc5469d42a0cfcfb5882fbb",
           "lastSyncedAt": "2026-11-26T19:01:19.302Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "leetcode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "leetcode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2053-kth-distinct-string-in-an-array.py",
+          "path": "leetcode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.py",
+          "sha": "cb579c9c63ed3894c1afa023bcd94fd85024debb",
+          "lastSyncedAt": "2026-11-30T04:20:22.399Z"
         }
       ]
     },
