@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-26T19:04:44.722Z",
+  "updatedAt": "2026-11-30T04:20:21.804Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1964,6 +1964,26 @@
           "path": "leetcode/2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.py",
           "sha": "e08002780ac6f290bc02fe5fcab47591805839cc",
           "lastSyncedAt": "2026-11-26T16:04:35.350Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "leetcode/2053-kth-distinct-string-in-an-array/",
+      "readmePath": "leetcode/2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2053-kth-distinct-string-in-an-array.py",
+          "path": "leetcode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.py",
+          "sha": "cb579c9c63ed3894c1afa023bcd94fd85024debb",
+          "lastSyncedAt": "2026-11-30T04:20:21.804Z"
         }
       ]
     },
