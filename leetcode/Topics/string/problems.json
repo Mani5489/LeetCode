@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T09:31:33.032Z",
+  "updatedAt": "2026-12-01T09:31:34.135Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1243,7 +1243,7 @@
           "filename": "2062-count-vowel-substrings-of-a-string.py",
           "path": "leetcode/2062-count-vowel-substrings-of-a-string/2062-count-vowel-substrings-of-a-string.py",
           "sha": "08b1c9d2e81f65444c5e7cc79feb6766cc05c74f",
-          "lastSyncedAt": "2026-12-01T09:31:33.032Z"
+          "lastSyncedAt": "2026-12-01T09:31:34.135Z"
         }
       ]
     },
