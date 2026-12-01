@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 250 | 222 | 24 | 4 |
+| 252 | 224 | 24 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 146 |
+| 2 days | 9 days | 148 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-03 | 2 |
-| 2026-09-05 | 2 |
 | 2026-09-07 | 1 |
 | 2026-09-08 | 3 |
 | 2026-09-09 | 1 |
@@ -29,21 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-09-21 | 1 |
 | 2026-09-22 | 1 |
 | 2026-11-26 | 1 |
+| 2026-11-30 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 133 | 53% |
+| Array | 134 | 53% |
 | Sorting | 87 | 35% |
-| Hash Table | 66 | 26% |
-| String | 63 | 25% |
+| Hash Table | 68 | 27% |
+| String | 65 | 26% |
 | Database | 47 | 19% |
 | Greedy | 47 | 19% |
 | Math | 35 | 14% |
 | Two Pointers | 30 | 12% |
 | Binary Search | 25 | 10% |
-| Counting | 16 | 6% |
+| Counting | 17 | 7% |
 
 ## Topics
 
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 48 |
-| [Hash Table](Topics/hash-table/) | 90 |
+| [Hash Table](Topics/hash-table/) | 91 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 88 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 78 |
+| [String](Topics/string/) | 79 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
