@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T04:20:22.399Z",
+  "updatedAt": "2026-12-01T09:31:33.032Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1224,6 +1224,26 @@
           "path": "leetcode/2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.py",
           "sha": "cb579c9c63ed3894c1afa023bcd94fd85024debb",
           "lastSyncedAt": "2026-11-30T04:20:22.399Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2062",
+      "title": "Count Vowel Substrings of a String",
+      "slug": "count-vowel-substrings-of-a-string",
+      "problemName": "2062-count-vowel-substrings-of-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-vowel-substrings-of-a-string/",
+      "folderPath": "leetcode/2062-count-vowel-substrings-of-a-string/",
+      "readmePath": "leetcode/2062-count-vowel-substrings-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2062-count-vowel-substrings-of-a-string.py",
+          "path": "leetcode/2062-count-vowel-substrings-of-a-string/2062-count-vowel-substrings-of-a-string.py",
+          "sha": "08b1c9d2e81f65444c5e7cc79feb6766cc05c74f",
+          "lastSyncedAt": "2026-12-01T09:31:33.032Z"
         }
       ]
     },
