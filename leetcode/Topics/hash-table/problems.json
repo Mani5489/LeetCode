@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T09:31:33.032Z",
+  "updatedAt": "2026-12-02T11:26:51.341Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1424,6 +1424,26 @@
           "path": "leetcode/2062-count-vowel-substrings-of-a-string/2062-count-vowel-substrings-of-a-string.py",
           "sha": "08b1c9d2e81f65444c5e7cc79feb6766cc05c74f",
           "lastSyncedAt": "2026-12-01T09:31:33.032Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2068",
+      "title": "Check Whether Two Strings are Almost Equivalent",
+      "slug": "check-whether-two-strings-are-almost-equivalent",
+      "problemName": "2068-check-whether-two-strings-are-almost-equivalent",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-whether-two-strings-are-almost-equivalent/",
+      "folderPath": "leetcode/2068-check-whether-two-strings-are-almost-equivalent/",
+      "readmePath": "leetcode/2068-check-whether-two-strings-are-almost-equivalent/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2068-check-whether-two-strings-are-almost-equivalent.py",
+          "path": "leetcode/2068-check-whether-two-strings-are-almost-equivalent/2068-check-whether-two-strings-are-almost-equivalent.py",
+          "sha": "7e26f8b81620ca8face88cd3c9d095b4721556aa",
+          "lastSyncedAt": "2026-12-02T11:26:51.341Z"
         }
       ]
     },
