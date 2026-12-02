@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 252 | 224 | 24 | 4 |
+| 253 | 225 | 24 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 148 |
+| 3 days | 9 days | 149 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-07 | 1 |
 | 2026-09-08 | 3 |
 | 2026-09-09 | 1 |
 | 2026-09-10 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 134 | 53% |
-| Sorting | 87 | 35% |
-| Hash Table | 68 | 27% |
-| String | 65 | 26% |
+| Sorting | 87 | 34% |
+| Hash Table | 69 | 27% |
+| String | 66 | 26% |
 | Database | 47 | 19% |
 | Greedy | 47 | 19% |
 | Math | 35 | 14% |
 | Two Pointers | 30 | 12% |
 | Binary Search | 25 | 10% |
-| Counting | 17 | 7% |
+| Counting | 18 | 7% |
 
 ## Topics
 
@@ -56,7 +56,7 @@ Contains topicwise list of solved problems.
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 3 |
-| [Counting](Topics/counting/) | 30 |
+| [Counting](Topics/counting/) | 31 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Database](Topics/database/) | 47 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 48 |
-| [Hash Table](Topics/hash-table/) | 91 |
+| [Hash Table](Topics/hash-table/) | 92 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 88 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 79 |
+| [String](Topics/string/) | 80 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 30 |
