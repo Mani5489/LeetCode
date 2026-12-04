@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:20:21.804Z",
+  "updatedAt": "2026-12-04T04:44:35.359Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2004,6 +2004,26 @@
           "path": "leetcode/2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.py",
           "sha": "5262b2652698dec4483a82d8d96df1acc899ef23",
           "lastSyncedAt": "2026-11-26T16:04:30.494Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2085",
+      "title": "Count Common Words With One Occurrence",
+      "slug": "count-common-words-with-one-occurrence",
+      "problemName": "2085-count-common-words-with-one-occurrence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-common-words-with-one-occurrence/",
+      "folderPath": "leetcode/2085-count-common-words-with-one-occurrence/",
+      "readmePath": "leetcode/2085-count-common-words-with-one-occurrence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2085-count-common-words-with-one-occurrence.py",
+          "path": "leetcode/2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.py",
+          "sha": "d7ff4e204ed76af9432cc02c1e5a935f5a223cb5",
+          "lastSyncedAt": "2026-12-04T04:44:35.359Z"
         }
       ]
     },
