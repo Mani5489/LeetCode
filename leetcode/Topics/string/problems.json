@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T04:44:36.019Z",
+  "updatedAt": "2026-12-12T08:06:03.364Z",
   "problems": [
     {
       "frontendId": "5",
@@ -1284,6 +1284,26 @@
           "path": "leetcode/2085-count-common-words-with-one-occurrence/2085-count-common-words-with-one-occurrence.py",
           "sha": "d7ff4e204ed76af9432cc02c1e5a935f5a223cb5",
           "lastSyncedAt": "2026-12-04T04:44:36.019Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2103",
+      "title": "Rings and Rods",
+      "slug": "rings-and-rods",
+      "problemName": "2103-rings-and-rods",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rings-and-rods/",
+      "folderPath": "leetcode/2103-rings-and-rods/",
+      "readmePath": "leetcode/2103-rings-and-rods/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2103-rings-and-rods.py",
+          "path": "leetcode/2103-rings-and-rods/2103-rings-and-rods.py",
+          "sha": "80dc793e6cd852fd4d54e412cb61f8a23b21c7a7",
+          "lastSyncedAt": "2026-12-12T08:06:03.364Z"
         }
       ]
     },
