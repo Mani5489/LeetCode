@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-26T19:03:21.315Z",
+  "updatedAt": "2026-12-13T07:07:50.873Z",
   "problems": [
     {
       "frontendId": "1275",
@@ -64,6 +64,26 @@
           "path": "leetcode/1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.py",
           "sha": "5430d0b897492ced5816d16368502640d71ccf72",
           "lastSyncedAt": "2026-11-26T16:11:15.593Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2133",
+      "title": "Check if Every Row and Column Contains All Numbers",
+      "slug": "check-if-every-row-and-column-contains-all-numbers",
+      "problemName": "2133-check-if-every-row-and-column-contains-all-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+      "folderPath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/",
+      "readmePath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "path": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "sha": "cc487cf886f84fe12ec9793d8024f1166387080b",
+          "lastSyncedAt": "2026-12-13T07:07:50.873Z"
         }
       ]
     },
