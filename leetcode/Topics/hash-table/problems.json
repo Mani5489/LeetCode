@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T08:06:05.145Z",
+  "updatedAt": "2026-12-13T07:07:49.264Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1504,6 +1504,26 @@
           "path": "leetcode/2103-rings-and-rods/2103-rings-and-rods.py",
           "sha": "80dc793e6cd852fd4d54e412cb61f8a23b21c7a7",
           "lastSyncedAt": "2026-12-12T08:06:05.145Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2133",
+      "title": "Check if Every Row and Column Contains All Numbers",
+      "slug": "check-if-every-row-and-column-contains-all-numbers",
+      "problemName": "2133-check-if-every-row-and-column-contains-all-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+      "folderPath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/",
+      "readmePath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "path": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "sha": "cc487cf886f84fe12ec9793d8024f1166387080b",
+          "lastSyncedAt": "2026-12-13T07:07:49.264Z"
         }
       ]
     },
