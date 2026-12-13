@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T04:44:35.359Z",
+  "updatedAt": "2026-12-13T07:07:49.264Z",
   "problems": [
     {
       "frontendId": "1",
@@ -2064,6 +2064,26 @@
           "path": "leetcode/2099-find-subsequence-of-length-k-with-the-largest-sum/2099-find-subsequence-of-length-k-with-the-largest-sum.py",
           "sha": "09970125d0ffd38f31df8ac23c9ce360caba54ba",
           "lastSyncedAt": "2026-11-26T15:57:22.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2133",
+      "title": "Check if Every Row and Column Contains All Numbers",
+      "slug": "check-if-every-row-and-column-contains-all-numbers",
+      "problemName": "2133-check-if-every-row-and-column-contains-all-numbers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/",
+      "folderPath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/",
+      "readmePath": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "path": "leetcode/2133-check-if-every-row-and-column-contains-all-numbers/2133-check-if-every-row-and-column-contains-all-numbers.py",
+          "sha": "cc487cf886f84fe12ec9793d8024f1166387080b",
+          "lastSyncedAt": "2026-12-13T07:07:49.264Z"
         }
       ]
     },
