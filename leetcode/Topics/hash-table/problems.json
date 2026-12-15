@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T07:11:47.859Z",
+  "updatedAt": "2026-12-15T03:52:17.118Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1544,6 +1544,26 @@
           "path": "leetcode/2154-keep-multiplying-found-values-by-two/2154-keep-multiplying-found-values-by-two.py",
           "sha": "be42da3a915f77763e9ac5e8142f6f77b3272b0d",
           "lastSyncedAt": "2026-11-26T15:57:31.679Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2190",
+      "title": "Most Frequent Number Following Key In an Array",
+      "slug": "most-frequent-number-following-key-in-an-array",
+      "problemName": "2190-most-frequent-number-following-key-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/",
+      "folderPath": "leetcode/2190-most-frequent-number-following-key-in-an-array/",
+      "readmePath": "leetcode/2190-most-frequent-number-following-key-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2190-most-frequent-number-following-key-in-an-array.py",
+          "path": "leetcode/2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.py",
+          "sha": "80f026443848bb42ec8186a2fdef8e8140f31c9b",
+          "lastSyncedAt": "2026-12-15T03:52:17.118Z"
         }
       ]
     },
