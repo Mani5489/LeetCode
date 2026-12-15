@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-04T04:44:36.019Z",
+  "updatedAt": "2026-12-15T03:52:17.118Z",
   "problems": [
     {
       "frontendId": "169",
@@ -564,6 +564,26 @@
           "path": "leetcode/2148-count-elements-with-strictly-smaller-and-greater-elements/2148-count-elements-with-strictly-smaller-and-greater-elements.py",
           "sha": "46842148b54a14eb84bc09a3d663b18eafe6331e",
           "lastSyncedAt": "2026-11-26T15:57:41.371Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2190",
+      "title": "Most Frequent Number Following Key In an Array",
+      "slug": "most-frequent-number-following-key-in-an-array",
+      "problemName": "2190-most-frequent-number-following-key-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/most-frequent-number-following-key-in-an-array/",
+      "folderPath": "leetcode/2190-most-frequent-number-following-key-in-an-array/",
+      "readmePath": "leetcode/2190-most-frequent-number-following-key-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2190-most-frequent-number-following-key-in-an-array.py",
+          "path": "leetcode/2190-most-frequent-number-following-key-in-an-array/2190-most-frequent-number-following-key-in-an-array.py",
+          "sha": "80f026443848bb42ec8186a2fdef8e8140f31c9b",
+          "lastSyncedAt": "2026-12-15T03:52:17.118Z"
         }
       ]
     },
