@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 256 | 228 | 24 | 4 |
+| 257 | 229 | 24 | 4 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 152 |
+| 1 days | 9 days | 153 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-11 | 1 |
 | 2026-09-15 | 1 |
 | 2026-09-16 | 2 |
 | 2026-09-18 | 2 |
@@ -29,34 +28,35 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 136 | 53% |
+| Array | 137 | 53% |
 | Sorting | 87 | 34% |
-| Hash Table | 72 | 28% |
-| String | 68 | 27% |
+| Hash Table | 73 | 28% |
+| String | 68 | 26% |
 | Database | 47 | 18% |
 | Greedy | 47 | 18% |
 | Math | 35 | 14% |
 | Two Pointers | 30 | 12% |
 | Binary Search | 25 | 10% |
-| Counting | 19 | 7% |
+| Counting | 20 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 146 |
+| [Array](Topics/array/) | 147 |
 | [Binary Search](Topics/binary-search/) | 25 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 15 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 3 |
-| [Counting](Topics/counting/) | 32 |
+| [Counting](Topics/counting/) | 33 |
 | [Counting Sort](Topics/counting-sort/) | 5 |
 | [Database](Topics/database/) | 47 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 48 |
-| [Hash Table](Topics/hash-table/) | 95 |
+| [Hash Table](Topics/hash-table/) | 96 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 9 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
