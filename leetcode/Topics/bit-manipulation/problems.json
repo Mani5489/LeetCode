@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-11-26T19:02:33.846Z",
+  "updatedAt": "2026-12-16T05:58:05.216Z",
   "problems": [
     {
       "frontendId": "67",
@@ -304,6 +304,26 @@
           "path": "leetcode/2032-two-out-of-three/2032-two-out-of-three.py",
           "sha": "f8b861fca47c81c2aebaf67d6a051ebf61d5e53d",
           "lastSyncedAt": "2026-11-26T19:01:10.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2206",
+      "title": "Divide Array Into Equal Pairs",
+      "slug": "divide-array-into-equal-pairs",
+      "problemName": "2206-divide-array-into-equal-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/divide-array-into-equal-pairs/",
+      "folderPath": "leetcode/2206-divide-array-into-equal-pairs/",
+      "readmePath": "leetcode/2206-divide-array-into-equal-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2206-divide-array-into-equal-pairs.py",
+          "path": "leetcode/2206-divide-array-into-equal-pairs/2206-divide-array-into-equal-pairs.py",
+          "sha": "6f536daa6e14a6b4feb363fb139f6251aedbe2e2",
+          "lastSyncedAt": "2026-12-16T05:58:05.216Z"
         }
       ]
     }
